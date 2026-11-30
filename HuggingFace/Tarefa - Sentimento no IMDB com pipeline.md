@@ -1,0 +1,1 @@
+Use a classe pipeline da biblioteca transformers do HuggingFace ([Behind the pipeline - Hugging Face NLP Course](https://huggingface.co/learn/nlp-course/chapter2/2?fw=pt)) para analisar o sentimento da base IMDB https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz.

@@ -1,0 +1,27 @@
+# Material de apoio (anotações do Obsidian)
+/docs/
+
+# Ambientes virtuais e editor
+.venv/
+venv/
+.vscode/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets baixados pelos notebooks
+mnist/
+aclImdb/
+*.tar.gz
+*.gz
+
+# Modelos treinados
+*.keras
+*.h5
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
